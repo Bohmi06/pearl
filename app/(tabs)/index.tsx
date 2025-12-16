@@ -1,33 +1,21 @@
-import { Image } from 'expo-image';
-import { Platform, StyleSheet } from 'react-native';
+import { View, Text, StyleSheet } from "react-native";
 
-import { HelloWave } from '@/components/hello-wave';
-import ParallaxScrollView from '@/components/parallax-scroll-view';
-import { ThemedText } from '@/components/themed-text';
-import { ThemedView } from '@/components/themed-view';
-import { Link } from 'expo-router';
+export default function Index() {
+  return(
+    <View style={{flex:1,justifyContent:"space-between"}} >
+      /*top*/
+        <View style={{display:"flex",justifyContent:"center",alignItems:"center", marginTop:50}}>
+          <Text style={{color:"gray",fontSize:20}}>About my first app</Text>
+        </View>
+      /*body*/
+        <View>
+          <Text style={{color:"gray",fontSize:20}}> This is an hospitality managment app</Text>
+        </View>
+      /*bottom*/
+        <View>
+          <Text style={{color:"gray",fontSize:20}}>Get started</Text>
+        </View>
 
-export default function HomeScreen() {
-  return (
-    <></>
+    </View>
   )
 }
-
-const styles = StyleSheet.create({
-  titleContainer: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: 8,
-  },
-  stepContainer: {
-    gap: 8,
-    marginBottom: 8,
-  },
-  reactLogo: {
-    height: 178,
-    width: 290,
-    bottom: 0,
-    left: 0,
-    position: 'absolute',
-  },
-});
