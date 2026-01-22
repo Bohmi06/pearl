@@ -1,8 +1,11 @@
 import { Text, View, Image,TouchableOpacity, ImageBackground } from "react-native";
 import { appStyles} from "../utilities/mainstyles"
+import { Link } from "expo-router";
 
 
 export default function Index() {
+
+  
   return (
    <View style={appStyles.wrapper}>
       {/*header*/}
@@ -10,7 +13,7 @@ export default function Index() {
        style={appStyles.imgView}>
 
       <View>
-        <Text style={appStyles.headerText}>Pearl Hospitality</Text>
+        <Text style={appStyles.HeaderText}>Pearl Hospitality</Text>
       </View>
       
       <View>
@@ -20,11 +23,11 @@ export default function Index() {
 
       {/*bottom*/}
      
-      <TouchableOpacity>
+      <Link href={"/(tabs)/home"}>
         <View style={appStyles.getstartedView}>
           <Text style={appStyles.imgtext}>Get Started</Text>
         </View>
-      </TouchableOpacity>
+      </Link>
 
   
 
