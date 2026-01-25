@@ -144,7 +144,39 @@ export const appStyles = StyleSheet.create({
      height:40,
      width:100,
      borderRadius:10,
-     
+
+
+    },
+
+    //settings
+    
+    setHead:{
+        display:"flex",
+        flexDirection:"row",
+        justifyContent:"space-between",
+        alignItems:"center",
+        padding:10,
+        
+
+    },
+    SHCon1:{
+        display:"flex",
+        flexDirection:"row",
+        justifyContent:"space-evenly",
+        alignItems:"center",
+        gap:10,
+
+    },
+    SHText1:{
+        fontSize:17,
+        fontWeight:"400",
+        fontFamily:"Relyne-Regular"
+
+    },
+    SHText2:{
+        fontSize:15,
+        fontWeight:"300",
+        fontFamily:"Relyne-Regular"
 
 
     },
