@@ -1,10 +1,14 @@
-import { View,Text } from "react-native";
+
+import { View, Text, KeyboardAvoidingView, ScrollView,TextInput } from "react-native"
+import { SafeAreaProvider, SafeAreaView } from "react-native-safe-area-context"
 
 export default function GuestList() {
-    return(
-        <View>
-            <Text>Guest List Screen</Text>
-        </View>
-    )
+    return (
     
+                        <View>
+                            <Text>ADD GUESTS</Text>
+                            </View>
+                     
+    )
+
 }

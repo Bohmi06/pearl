@@ -1,11 +1,5 @@
 import {
-    View,
-    Text,
-    TouchableOpacity,
-    TextInput,
-    FlatList,
-    Image, Pressable,
-} from "react-native";
+    View,Text,TouchableOpacity,TextInput,FlatList,Image, Pressable,} from "react-native";
 import { SafeAreaProvider, SafeAreaView } from "react-native-safe-area-context";
 import Ionicons from "@expo/vector-icons/Ionicons";
 import { appStyles } from "../../utilities/mainstyles";
@@ -21,10 +15,6 @@ export default function Home() {
 
 
     const [selectedText, setSelectedText] = useState()
-
-
-
-
 
     return (
         <SafeAreaProvider>
@@ -46,7 +36,7 @@ export default function Home() {
 
                         <View style={{ justifyContent: "center", alignItems: "center" }}>
                             <View style={{ flexDirection: "row", gap: 10 }}>
-                                <TextInput placeholder="SEARCH ROOMS" style={appStyles.input} />
+                                <TextInput placeholder="SEARCH ROOMS" style={appStyles.SearchInput} />
                                 <TouchableOpacity>
                                     <Ionicons
                                         name="filter-circle"
@@ -79,19 +69,17 @@ export default function Home() {
                                                     </Text>
                                                 </View>
                                                 <View style={{ flexDirection: "row", justifyContent: "center", alignItems: "center", gap: 5 }}>
-                                                    <FontAwesome name="star-o" size={24} color="black" />
-                                                    <Text>{item.rating}</Text>
+                                                    <FontAwesome name="star-o" size={24} color={appColors.lielac} />
+                                                    <Text style={{color:appColors.lielac}}>{item.rating}</Text>
                                                 </View>
                                             </View>
                                             <View style={{ paddingHorizontal: 12 }}>
                                                 <Pressable onPress={() => setSelectedText(!selectedText)}>
-                                                    {selectedText ? <Text style={appStyles.desc}>{item.description}</Text>
+                                                    {selectedText ? <Text style={appStyles.desc}>{item.description}...less</Text>
                                                         :
-                                                        <Text style={appStyles.desc}>{item.description.slice(0, 40)}</Text>
+                                                        <Text style={appStyles.desc}>{item.description.slice(0, 90)}...more</Text>
 
                                                     }
-
-
                                                 </Pressable>
                                             </View>
 
@@ -99,7 +87,7 @@ export default function Home() {
                                                 <Text style={appStyles.price}>{item.price}</Text>
                                                 <View style={appStyles.ctabtn}>
                                                     <Link href={"(tabs)/addguest"}>
-                                                        <Text style={{ fontSize: 14, color: "white" }}>
+                                                        <Text style={{ fontSize: 14, color: "white", fontFamily: "Chubsy Snack" }}>
                                                             {item.cta}
                                                         </Text>
                                                     </Link>
